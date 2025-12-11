@@ -1,0 +1,131 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+.navbar {
+    background: #2c3e50;
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a,
+.navbar button {
+    color: #ecf0f1;
+    margin-left: 1rem;
+    text-decoration: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 1.5rem auto;
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 4px;
+}
+
+h2 {
+    margin-bottom: 12px;
+    border-left: 4px solid #3498db;
+    padding-left: 10px;
+}
+
+#bookForm {
+    background: #fafafa;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+#bookForm label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#bookForm input,
+#bookForm textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.btn {
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    border: none;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    background: #3498db;
+    color: white;
+}
+.btn-primary:hover {
+    background: #2980b9;
+}
+
+.btn-edit,
+.editBtn {
+    background: #f1c40f;
+    color: #000;
+}
+.btn-edit:hover,
+.editBtn:hover {
+    background: #d4ac0d;
+}
+
+.btn-danger,
+.deleteBtn {
+    background: #e74c3c;
+    color: white;
+}
+.btn-danger:hover,
+.deleteBtn:hover {
+    background: #c0392b;
+}
+
+.btn-secondary {
+    background: #7f8c8d;
+    color: white;
+}
+.btn-secondary:hover {
+    background: #707b7c;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th, table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background: #2c3e50;
+    color: white;
+}
+
+#ordersList li {
+    padding: 10px;
+    background: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 6px;
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+    <script defer th:src="@{/js/dashboard.js}"></script>
+</head>
+<body>
+<header class="navbar"><h1>User Dashboard</h1>
+    <nav><a th:href="@{/}">Store</a><a th:href="@{/cart}">Cart</a>
+        <a th:href="@{/login}">Login</a><a th:href="@{/signup}">Sign Up</a>
+        <button id="logoutBtn">Logout</button>
+    </nav>
+</header>
+<main class="container"><h2>My Orders</h2>
+    <ul id="myOrders"></ul>
+</main>
+</body>
+</html>

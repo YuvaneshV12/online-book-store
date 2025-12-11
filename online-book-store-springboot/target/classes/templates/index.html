@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Store</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+    <script defer th:src="@{/js/app.js}"></script>
+</head>
+<body>
+<header class="navbar"><h1>Book Store</h1>
+    <nav><a th:href="@{/dashboard}">My Orders</a><a th:href="@{/cart}">Cart</a><a th:href="@{/login}">Login</a><a
+            th:href="@{/signup}">Sign Up</a><a th:href="@{/admin}">Admin</a>
+        <button id="logoutBtn">Logout</button>
+    </nav>
+</header>
+<main class="container">
+    <section class="search-bar">
+        <form method="get" th:action="@{/}"><input name="q" placeholder="Search" th:value="${searchQuery}" type="text">
+            <button type="submit">Search</button>
+        </form>
+    </section>
+    <section class="book-grid">
+        <div class="book-card" th:each="book:${books}"><h3 th:text="${book.title}">Title</h3>
+            <p th:text="${book.author}">Author</p>
+            <p>₹<span th:text="${book.price}">0</span></p>
+            <button class="add-to-cart-btn" th:attr="data-book-id=${book.id}">Add to cart</button>
+            <button class="buy-now-btn" th:attr="data-book-id=${book.id}">Buy now</button>
+        </div>
+    </section>
+</main>
+</body>
+</html>
